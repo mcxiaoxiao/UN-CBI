@@ -116,10 +116,21 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 | 核心原则 | 过去行为预测未来 | 只讲做过的事。说 “I did…”，不说 “I would…” |
 | 问题设计 | 标准化，基于能力模型 | 每题对应一项能力，答完点明是哪项 |
 | 评估方式 | 结构化评分，客观量化 | 结果要有数字，话要能被打分 |
+| 评分骨架 | Situation → Action → Result（背景 15% / 行动 60–70% / 结果 15–25%） | 背景一句话带过，**我做了什么 / 做了什么判断**占大头，结尾给数字结果 + 一句收获 |
+
+**UN 官方能力语言**（答完点题时用这些词，和考官打分表对齐）：沟通与协作（communicate and collaborate）｜分析与规划（analyze and plan）｜取得有积极影响的成果（deliver results with positive impact）｜学习与发展（learn and develop）｜适应与创新（adapt and innovate）｜包容（inclusion）｜责任心（accountability / professionalism）。
 
 **会考的能力**：沟通力｜团队精神｜冲突处理｜包容力｜适应力｜责任心
 
-**每题最后点题**：I think that shows my competency in [能力名].（我觉得这体现了我在……方面的能力。）“I have enough competency” 只在 B5 说，其他题用点题句更自然。
+**每题最后点题**：I think that shows my competency in [能力名].（我觉得这体现了我在……方面的能力。）“I have enough competency” 只在 B5 说，其他题用点题句更自然。点题句要说得像现场想到的，别像背模板——比如 “I guess that's how I adapt when things move fast.”
+
+### 口语可用提示句（可选，不进主稿）
+
+> 下面几句是**临场可插入的口语提示**，不是主稿的一部分。语境对得上就自然说一句，对不上就别说，别硬塞。
+
+- **匹配岗位**：`My experience is well suited to the job description's requirement.`（我的经历和岗位描述的要求很契合。）——A1 结尾、A7、B5 都能接。
+- **主动对接一线**：`I make a point to reach out to the frontline — talk to the people who actually use the tool, not just read a requirements doc.`（我会主动对接一线——直接和真正用工具的人聊，而不只是看需求文档。）——A4、A9、B6、B19 可用。
+- **性格定调**：`I'm an extrovert — inclusive, outgoing, and I take responsibility.`（我是个外向的人——包容、开朗、有担当。）——A1、B1、B5 用来一句话定性格。
 
 ### 核心考察：境外国际化环境适配力（整场的总评分项）
 
@@ -143,10 +154,10 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 **逻辑**：1️⃣ 教育 → 2️⃣ 研究（3 论文 + 3 专利，简洁带过）→ 3️⃣ 工程（FrontPost 含 DevOps + Huxun）→ 4️⃣ 性格 + 每天英文 + 罗马汇报 + 海外/曼谷 → 5️⃣ 动机 + 借机会成长
 
 **EN**
-> 1️⃣ Good morning, Ms. X. I'm XXX, a first-year master's student in cybersecurity at Harbin Institute of Technology. 2️⃣ I've published **three academic papers** and I'm an inventor on **three patent applications**. 3️⃣ I also build real products — and all three things in the JD, I've done: an online learning platform, small training tools, and technical documentation with user support. At FrontPost I develop apps across Android, iOS, web and backend, with DevOps and CI/CD. Earlier I co-founded Huxun, an education mini-program, and led a four-person team as technical lead. We launched in one month, rolled out to over five universities in Hangzhou, and reached **hundreds of teachers** and **1,000 daily users**. 4️⃣ As for myself, I'm outgoing and very open. I work in English every day — reading English docs and coding in English — and I've presented to an international audience in Rome. I've also spent several months abroad across a few countries, mainly travelling, and I've been to Bangkok and really love this city. So working in a multicultural team is something I'm genuinely looking forward to. 5️⃣ I'm here to put my engineering and research skills behind a mission that matters — helping CIFAL build digital tools that let training reach more people — and I'm looking forward to using this opportunity to grow my ability to work in a multicultural atmosphere.
+> 1️⃣ Good morning, Ms. X. I'm XXX, a first-year master's student in cybersecurity at Harbin Institute of Technology. 2️⃣ I've published **three academic papers**, and I'm an inventor on **three patent applications**. 3️⃣ But I don't just do research — I also ship real products. Actually, all three things in your JD I've already built: an online learning platform, small training tools, and technical documentation with user support. At FrontPost I develop across Android, iOS, web and the backend, and I own the DevOps and CI/CD too. Before that I co-founded Huxun, an education mini-program, and led a four-person team as technical lead — we launched in one month, rolled out to over five universities in Hangzhou, and reached **hundreds of teachers** and **1,000 daily users**. 4️⃣ As a person I'm outgoing and open — I'd say I'm an extrovert, inclusive and I take responsibility. I work in English every day — reading docs and writing code in English — and I've presented my research to an international audience in Rome. I've also spent a few months abroad, mostly travelling, and I've been to Bangkok and really love the city. So working in a multicultural team is something I'm genuinely looking forward to. 5️⃣ I'm here to put my engineering and research skills behind a mission that matters — helping CIFAL build digital tools that let training reach more people — and I'm confident I can hit the ground running and grow into this international environment.
 
 **中文对照**
-> 1️⃣ 老师早上好，我是某某某，哈工大网络安全研一。2️⃣ 我发表过**三篇学术论文**，也是**三项发明专利**的发明人。3️⃣ 我也做真实产品——你们 JD 里的三件事我都做过：线上学习平台、小型培训工具、技术文档和用户支持。在 FrontPost 我开发 Android、iOS、网页和后端，也做 DevOps 和 CI/CD；更早我联合创立教育小程序互寻岛，作为技术负责人带四人团队，一个月上线，推广到杭州五所大学，**数百位老师**入驻，**日活一千**。4️⃣ 我自己性格外向、很开放，每天用英文工作——看英文文档、用英文写代码——也在罗马向国际听众做过汇报。我还去过几个国家、前后待了几个月，主要是旅行，也来过曼谷，很喜欢这座城市，所以我真心期待在多元文化团队里工作。5️⃣ 我来这里，是想把工程和研究能力用在有意义的事上——帮 CIFAL 做出让培训触达更多人的数字工具——也期待借这个机会提升自己在多元文化氛围中工作的能力。
+> 1️⃣ 老师早上好，我是某某某，哈工大网络安全研一。2️⃣ 我发表过**三篇学术论文**，也是**三项发明专利**的发明人。3️⃣ 但我不只是做研究——我也做真实产品。其实你们 JD 里的三件事我都已经做过：线上学习平台、小型培训工具、技术文档和用户支持。在 FrontPost 我开发 Android、iOS、网页和后端，也负责 DevOps 和 CI/CD；更早我联合创立教育小程序互寻岛，作为技术负责人带四人团队——一个月上线，推广到杭州五所大学，**数百位老师**入驻，**日活一千**。4️⃣ 我自己性格外向、开放——可以说我是个外向的人，包容、有担当。我每天用英文工作——看英文文档、用英文写代码——也在罗马向国际听众汇报过自己的研究。我还去过几个国家、前后待了几个月，主要是旅行，也来过曼谷，很喜欢这座城市，所以我真心期待在多元文化团队里工作。5️⃣ 我来这里，是想把工程和研究能力用在有意义的事上——帮 CIFAL 做出让培训触达更多人的数字工具——我有信心能快速上手，也在这个国际化环境里成长起来。
 
 **追问**：What do you do at FrontPost? → I organize the team to develop features across the frontend and backend before each deadline, and I set up our CI/CD pipeline and workflow. I also host the weekly meeting to track progress and keep everyone aligned, plus I own the background jobs that keep delivery reliable.（组织团队在截止时间前完成前后端功能开发，搭建 CI/CD 流水线和工作流；主持周会跟进进度、让大家对齐；并负责保证推送可靠的后台任务。）
 
@@ -155,10 +166,10 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 **逻辑**：1️⃣ 公共使命 + 愿景（好愿景，我想参与）→ 2️⃣ 经历印证（Huxun 省老师时间 + FrontPost 免费给低收入地区）→ 3️⃣ 具体使命（connector、建本地能力，是我成长的地方）→ 4️⃣ 长期目标：东南亚 + 有信心带经验进来
 
 **EN**
-> 1️⃣ What really motivates me is the chance to put my engineering behind a **public mission**. The UN Institute for Training and Research exists to strengthen decision-makers' capacity, and CIFAL turns that into real training delivered to public servants across Asia-Pacific. It's a great vision, and I want to contribute to it, not just observe. 2️⃣ I've seen how a simple, well-built tool saves non-technical staff time and lets a programme reach far more people: at Huxun we built a resource library that saved teachers time; at FrontPost our mission is "new knowledge, for everyone," with **free access for users in lower-income regions** — free courses and free high-quality information, made accessible to those regions. 3️⃣ On your specific mandate: CIFAL Bangkok focuses on climate change and smart communities, working through governments and local partners rather than delivering from outside. That **connector role**, building local capacity, is a great place for me to grow, and it's exactly what I want to learn and support. 4️⃣ My long-term goal is to work in Southeast Asia in an international, multicultural setting. This is the right first step, and I'm confident I can bring my experience into your meaningful practice.
+> 1️⃣ What really motivates me is the chance to put my engineering behind a **public mission**. The UN Institute for Training and Research exists to strengthen decision-makers' capacity, and CIFAL turns that into real training delivered to public servants across Asia-Pacific. It's a great vision, and I want to contribute to it, not just observe. 2️⃣ I've seen how a simple, well-built tool saves non-technical staff time and lets a programme reach far more people: at Huxun we built a resource library that saved teachers time; at FrontPost our mission is "new knowledge, for everyone," with **free access for users in lower-income regions** — free courses and free high-quality information, made accessible to those regions. 3️⃣ On your specific mandate: CIFAL Bangkok focuses on climate change and smart communities, working through governments and local partners rather than delivering from outside. That **connector role**, building local capacity, is a great place for me to grow, and it's exactly what I want to learn and support. 4️⃣ My long-term goal is to build my career in Southeast Asia, inside an international, multicultural environment. I want to immerse myself in how a UN body actually works — its culture, its rhythm, the way people collaborate across borders — and grow into someone who can contribute there. This internship is exactly the right first step, and I'm confident I can bring my experience into your meaningful practice.
 
 **中文对照**
-> 1️⃣ 真正打动我的，是把工程能力用在**公共使命**上的机会。联合国训练研究所为提升决策者能力而存在，CIFAL 把它变成交付给亚太公务员的真实培训。这是个很好的愿景，我想参与其中，而不只是旁观。2️⃣ 我见过一个好用的简单工具能帮非技术人员省时间、让项目触达更多人：互寻岛我做了给老师省时间的资料库；FrontPost 的愿景是“前沿知识，平等可达”，给低收入地区用户**免费开放**——免费课程和免费的高质量信息，让这些地区也能触达。3️⃣ 说到具体使命：CIFAL Bangkok 聚焦气候变化和智慧社区，通过政府和本地伙伴推进，而不是从外面交付。这种建设本地能力的 **connector 角色**，是我成长的好地方，也正是我想学、想支持的。4️⃣ 我长期想在东南亚的国际化、多元文化环境工作，这是合适的第一步，我也有信心把自己的经验带进你们有意义的实践里。
+> 1️⃣ 真正打动我的，是把工程能力用在**公共使命**上的机会。联合国训练研究所为提升决策者能力而存在，CIFAL 把它变成交付给亚太公务员的真实培训。这是个很好的愿景，我想参与其中，而不只是旁观。2️⃣ 我见过一个好用的简单工具能帮非技术人员省时间、让项目触达更多人：互寻岛我做了给老师省时间的资料库；FrontPost 的愿景是“前沿知识，平等可达”，给低收入地区用户**免费开放**——免费课程和免费的高质量信息，让这些地区也能触达。3️⃣ 说到具体使命：CIFAL Bangkok 聚焦气候变化和智慧社区，通过政府和本地伙伴推进，而不是从外面交付。这种建设本地能力的 **connector 角色**，是我成长的好地方，也正是我想学、想支持的。4️⃣ 我长期想在东南亚的国际化、多元文化环境里发展职业。我想真正沉浸进去——了解一个联合国机构到底怎么运转、它的文化和节奏、大家怎么跨境协作——抱着迎接挑战的心态，长成一个能在这里做出贡献的人。这次实习正是合适的第一步，我也有信心把自己的经验带进你们有意义的实践里。
 
 **追问**：Example from your background that inspired you? → FrontPost's free access for lower-income regions showed me a product can change who gets access, not just earn money — so our tech can serve a bigger mission. Huxun showed the same: a good tool lifts people's capacity and efficiency.（FrontPost 免费让我看到产品能改变谁获得机会、不只是赚钱，所以技术可以服务更大的使命；互寻岛也说明好工具能提升人的能力和效率。）
 **追问**：More on your specific mandate? → CIFAL Bangkok does capacity building, not aid — it trains officials to lead climate and smart-community work themselves; my job is to make the supporting digital tools reliable and easy to use.（做的是能力建设不是援助——培训官员让他们自己主导；我让支持培训的数字工具可靠好用。）
@@ -216,54 +227,54 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 **逻辑**：1️⃣ 先说实话（国际化经验不多，旅行）→ 2️⃣ 罗马 IJCNN 英文汇报 → 3️⃣ FrontPost 做 i18n → 4️⃣ 和政府人员一起改进产品（漠河/齐齐哈尔/珠海）→ 5️⃣ 曼谷生活 → 6️⃣ 先听、说清、确认理解、往前推 + 好奇 + 职业不局限中国（约 80 秒）
 
 **EN**
-> 1️⃣ To be honest, I don't have much international work experience yet. I've been to many countries and stayed a few months, but mostly travelling.
+> 1️⃣ To be honest, I don't have much international work experience yet — I've been to many countries and stayed a few months, but mostly travelling.
 >
-> 2️⃣ But I presented my research at **IJCNN in Rome**, in English, to people from many countries. That taught me to explain complex work clearly and specifically, and to answer questions in English.
+> 2️⃣ But I did present my research at **IJCNN in Rome**, in English, to people from many countries. That taught me to explain complex work clearly and specifically, and to answer questions in English on the spot.
 >
-> 3️⃣ At FrontPost we also do **i18n** — internationalisation, native support for multiple languages — so English is part of my daily work.
+> 3️⃣ And English isn't just for conferences — at FrontPost we do **i18n**, native support for multiple languages, so English is part of my daily work.
 >
-> 4️⃣ I also work with government people — in **Mohe, Qiqihar and Zhuhai**. As a software developer I have to figure out what they need, talk with them and exchange views, to improve the product.
+> 4️⃣ I've also worked closely with government people — in **Mohe, Qiqihar and Zhuhai**. As the developer, my judgment was: don't guess what they need from a document. I make a point to **reach out to the frontline** — sit with the officials and community staff, walk through their real workflow, and talk it through. Then I turn what I heard into the product. Those tools were delivered on time and have run stably ever since.
 >
-> 5️⃣ I've been to Bangkok too, so the environment won't be completely new for me. I'm quite used to living in this city, and I like the atmosphere in Thailand.
+> 5️⃣ I've been to Bangkok too, so the environment won't be completely new — I'm used to the city and I like the atmosphere in Thailand.
 >
-> 6️⃣ My point is: in a multicultural context, **listen first** — figure out exactly what people mean, even when their English isn't perfect. Then say my own thing as clearly as I can, make sure we understand each other, and keep things moving on. I'm an extrovert, so I'm curious about how other people see things — I'm open. And I hope my career isn't limited to China.
+> 6️⃣ My point is: in a multicultural context, **listen first** — figure out exactly what people mean, even when their English isn't perfect. Then say my own thing as clearly as I can, check that we understand each other, and keep things moving. I'm an extrovert — I'm genuinely curious about how other people see things, and I'm open. I also hope my career isn't limited to China. I think that's how I **communicate and collaborate across differences**, and it's how I'd show up in your team.
 
 **中文对照**
-> 1️⃣ 说实话，我还没有很多国际化的工作经验。我去过不少国家，前后待过几个月，但主要是旅行。2️⃣ 不过我在**罗马 IJCNN** 用英文向来自很多国家的人做过汇报，这让我学会把复杂的东西讲清楚、讲准确，也能用英文回答问题。3️⃣ FrontPost 也做 **i18n**——国际化，原生支持多语言——所以英文是我日常工作的一部分。4️⃣ 我也和政府的人打交道——**漠河、齐齐哈尔和珠海**。作为软件开发者，我得先弄清他们需要什么，和他们聊、交换意见，再把产品改好。5️⃣ 我也去过曼谷，所以环境对我来说不会完全陌生。我挺习惯在这座城市生活，也喜欢泰国的氛围。6️⃣ 我的原则是，在多元文化的语境里，**先听**——弄清楚对方到底什么意思，哪怕他们英文不完美；然后把我自己的想法尽量说清楚，确认彼此理解，再把事情往前推。我是个外向的人，所以我对别人怎么看事情很好奇——我是开放的。我也希望我的职业不只局限在中国。
+> 1️⃣ 说实话，我还没有很多国际化的工作经验——我去过不少国家，前后待过几个月，但主要是旅行。2️⃣ 不过我在**罗马 IJCNN** 用英文向来自很多国家的人做过汇报，这让我学会把复杂的东西讲清楚、讲准确，也能当场用英文回答问题。3️⃣ 而且英文不只是开会用——FrontPost 做 **i18n**、原生支持多语言，所以英文是我日常工作的一部分。4️⃣ 我也和政府的人走得很近——**漠河、齐齐哈尔和珠海**。作为开发者，我的判断是：别坐在文档前猜他们要什么。我会**主动对接一线**——坐下来和官员、社区工作人员一起，把真实流程走一遍、聊透，再把听到的东西变成产品。这些工具都按时交付，到现在一直稳定运行。5️⃣ 我也去过曼谷，所以环境对我不会完全陌生——我挺习惯这座城市，也喜欢泰国的氛围。6️⃣ 我的原则是，在多元文化的语境里，**先听**——弄清楚对方到底什么意思，哪怕他们英文不完美；然后把我自己的想法尽量说清楚，确认彼此理解，再把事情往前推。我是个外向的人——我真心对别人怎么看事情好奇，也很开放。我也希望我的职业不只局限在中国。我觉得这就是我**跨差异沟通与协作**的方式，也是我会在你们团队里呈现的样子。
 
 **追问**：Real misunderstanding? → 讲一次你把对方流程画出来、确认后才动手、避免返工的真事。
 
 ### A5. Sudden changes? 适应突发变化
 
-**逻辑**：1️⃣ 背景（四人团队、尽快上线、需求变、同时推广）→ 2️⃣ 做法（技术负责人、组织开发、两阶段、P0/P1/P2 分工）→ 3️⃣ 结果（两个月上线、杭州、数百师生、1,000+ 用户）→ 4️⃣ 点题（分对任务、跟上节奏）（约 65–70 秒）
+**逻辑**：1️⃣ 背景（四人团队、一个月上线、需求变、同时推广）→ 2️⃣ 判断+做法（技术负责人、冻结首版范围、P0/P1/P2 分工、前两周搭框架/后两周做产品）→ 3️⃣ 结果（一个月上线、杭州 5 所大学、数百师生、日活过千、至今在跑）→ 4️⃣ 点题（适应与创新：保必须上线、任务分给对的人、跟上节奏）（约 65–70 秒）
 
 **EN**
-> 1️⃣ At Huxun, our four-person team had to launch our app and platform as fast as we could. The requirements kept changing, and we had to keep adapting. At the same time we were promoting it to more universities — finding channels, getting more students to sign up.
+> 1️⃣ At Huxun, our four-person team had to launch our app and platform fast — we had basically one month. The requirements kept changing, and we also had to promote it to universities at the same time — finding channels, getting students and teachers to sign up.
 >
-> 2️⃣ I'm full stack — I work and also organise the work, with two people full-time on it. The first month went into learning the framework, building the team and some approvals; the second month into building the product. My job was to sort things into **P0, P1, P2** — what has to be built now, what can wait a week, what can wait a month — and give each task to the right person, so we delivered on time without slowing the team down.
+> 2️⃣ I'm the technical lead and full stack, so I both build and organise. My judgment was: we can't build everything at once, so freeze the scope for the first launch and split everything into **P0, P1, P2** — what has to ship now, what can wait a week, what can wait a month. The first two weeks went to learning the framework, setting up the team and clearing approvals; the second two weeks to building the product. I gave each task to the right person, and we kept adapting the plan as requirements moved — without slowing the team down.
 >
-> 3️⃣ **Two months later**, we launched — in Hangzhou, hundreds of students and teachers, **over a thousand users**.
+> 3️⃣ **One month later**, we launched — in Hangzhou, rolled out to **five universities**, with **hundreds of teachers and students** and **over a thousand daily users**. It's still running today.
 >
-> 4️⃣ That's how I adapt — tasks to the right people, and keeping pace with the team. Just get things done and keep moving.
+> 4️⃣ That's how I adapt when things move fast — protect what must ship, put tasks in the right hands, and keep pace with the team. I think that shows my ability to **adapt and innovate** under changing conditions.
 
 **中文对照**
-> 1️⃣ 在互寻岛，我们四个人得尽快把 App 和平台做上线。需求一直在变，我们就得一直调整。同时还在往更多高校推广——找渠道、拉更多学生注册。2️⃣ 我是全栈——既干活，也组织工作，两个人全职在写。第一个月学框架、搭团队、走审批；第二个月做产品。我的活就是把事情分成 **P0、P1、P2**——哪些现在必须做、哪些能等一周、哪些能等一个月——然后把任务分给对的人，所以我们按时交付，也没拖团队进度。3️⃣ **两个月后**就上线了——在杭州，数百名学生和老师，**用户过千**。4️⃣ 我理解的适应力就是这样：把任务分给对的人，跟上团队的节奏，把事干完、继续往前走。
+> 1️⃣ 在互寻岛，我们四个人得尽快把 App 和平台做上线——基本只有一个月。需求一直在变，同时还得往高校推广——找渠道、拉老师和学生注册。2️⃣ 我是技术负责人、全栈，既写代码也组织工作。我的判断是：不可能一次全做完，所以先把首版范围冻结，把事情全分成 **P0、P1、P2**——哪些现在必须上线、哪些能等一周、哪些能等一个月。前两周用来学框架、搭团队、走审批；后两周做产品。我把每个任务分给对的人，需求变了就持续调整计划——但不让团队慢下来。3️⃣ **一个月后**就上线了——在杭州，推广到**五所大学**，**数百名老师和学生**，**日活过千**，到现在还在跑。4️⃣ 事情变化快的时候我就是这样适应的——保住必须上线的、把任务分给对的人、跟上团队节奏。我觉得这体现了我在变化中**适应与创新**的能力。
 
 **追问**：What did you cut? → 说出具体功能、告诉了谁、对方什么反应。
 
 ### A6. Disagreement? 意见分歧
 
-**逻辑**：1️⃣ 分歧是什么（产品方向，不是代码细节）→ 2️⃣ 先定规则（会反复发生、需要规则、目标一致、规则比赢重要）→ 3️⃣ 做法（先听、交换意见、不一致有人拍板、回去做自己的、朝共同目标走）（约 55 秒）
+**逻辑**：1️⃣ 分歧是什么（产品方向，不是代码细节）→ 2️⃣ 判断+做法（双方其实在朝共同目标努力；定规则：谁拍板；规则比赢重要；先听、交换意见、不一致有人拍板、全力执行）→ 3️⃣ 结果（按时交付、之后合作仍好）→ 4️⃣ 点题（团队合作、朝共同目标推进，不是争对错）（约 55 秒）
 
 **EN**
 > 1️⃣ In one project, a colleague and I disagreed on the approach — not the code details, but the product approach: we saw the same feature differently. What should it be?
 >
-> 2️⃣ Such things don't happen once — they happen many times. So early on we agreed on one rule: **who makes the final decision**. I think you need a rule like that, so when there's a conflict, there's a good way to solve it. We both want the same thing — the same focus, the same aim: to deliver a good product. So **the rule matters more than winning**. It's what really matters.
+> 2️⃣ Such things don't happen once — they happen many times. So my judgment early on was: we need one clear rule — **who makes the final decision**. That way, when there's a conflict, there's a fair way to end it instead of it dragging on. We both want the same thing — the same focus, the same aim: to deliver a good product. So **the rule matters more than winning**.
 >
-> 3️⃣ My way in a conflict was: listen first, exchange views until we understand each other. If we still don't agree, someone has to make the final decision. Then I go back to my part — and we keep going **toward a shared goal**.
+> 3️⃣ My way in a conflict was: listen first, exchange views until we really understand each other. If we still don't agree, someone makes the final decision, and I commit fully to my part. In that project we delivered on time, and we still work well together. I guess that shows how I handle disagreement — since we're both **striving for a shared goal**, it's about **teamwork**, not about being right.
 
 **中文对照**
-> 1️⃣ 有个项目里，我和同事在方案上有分歧——不是代码细节，是产品方向：同一个功能，我们看法不一样。它到底该做成什么样？2️⃣ 这种事不是只发生一次，会发生很多次。所以我们很早就定了一条规则：**谁做最终决定**。我觉得就得有这样一条规则，冲突的时候才有个好办法解决。我们想要的是同一个东西——同样的关注点、同样的目标：把产品做好交付出去。所以**规则比赢更重要**，这才是真正重要的。3️⃣ 我在冲突里的做法是：先听，交换意见，直到彼此真的理解。如果还是不一致，那就得有一个人拍板。然后我回去做好我这一块——继续**朝共同目标走**。
+> 1️⃣ 有个项目里，我和同事在方案上有分歧——不是代码细节，是产品方向：同一个功能，我们看法不一样。它到底该做成什么样？2️⃣ 这种事不是只发生一次，会发生很多次。所以我当时的判断是：得有一条清楚的规则——**谁做最终决定**。这样冲突才有个公平的了结方式，不会一直拖着。我们其实都在**朝共同目标努力**——同样的目标：把产品做好交付出去。所以**规则比赢更重要**。3️⃣ 我在冲突里的做法是：先听，交换意见，直到彼此真的理解。如果还是不一致，那就有人拍板，我全力做好自己这一块。那个项目最后按时交付，我们之后合作也一直很好。我想这就是我处理分歧的方式——既然都在朝共同目标努力，关键就是**团队合作**，不是争谁对谁错。
 
 **追问**：Did that feel fair? → I'd still raise my concern once with evidence, but once decided, my job is to make it work and flag risks early.（我会带依据提一次，决定后就做成并尽早提示风险。）
 **说更多时**：可展开——我把两个方案和风险写下来交给拍板人，项目按时交付，之后合作仍然很好；学到倾听不等于放弃看法，而是让决定基于真实原因而非谁更能辩。
@@ -297,14 +308,14 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 >
 > 2️⃣ **The platform**: at Huxun, an education mini-program, I built the front end, the back end and the database — course pages, sign-up, resource sharing. It reached **over a thousand daily users**, with hundreds of teachers, and it's still running.
 >
-> 3️⃣ **The tools**: for government clients in Mohe, Qiqihar and Zhuhai, I built small internal tools — role-based access, review steps — and they cut a lot of manual, repetitive work, and they're still running.
+> 3️⃣ **The tools**: for government clients in Mohe, Qiqihar and Zhuhai, my judgment was to reach out to the frontline first — sit with the officials and staff, see how they actually work — instead of guessing from a spec. So I built small internal tools around their real workflow — role-based access, review steps — and they cut a lot of manual, repetitive work. They were delivered on time and are still running stably today.
 >
 > 4️⃣ **Documentation and support**: at FrontPost our documentation is written natively in several languages — for people, and also for AI automation. It covers what users need to know, how to use each feature, and how to describe the details clearly. I also answer user questions and turn their feedback into the next version — working in English is just natural for me.
 >
-> 5️⃣ My bachelor's is in data science, and two of my database papers were published at AI conferences, so data and statistics are familiar. I also do UI design — the portfolio has the interfaces I built — and I use AI tools to work faster. With my cybersecurity background, I can also keep a platform stable and available. So I feel I'm a good fit for what this role asks for, and I'm confident I can put my experience into building better platforms for your organisation.
+> 5️⃣ My bachelor's is in data science, and two of my database papers were published at AI conferences, so data and statistics are familiar. I also do UI design — the portfolio has the interfaces I built — and I use AI tools to work faster. With my cybersecurity background, I can also keep a platform stable and available. So I feel I'm a good fit for what this role asks for, and I'm confident I can put my experience into building better platforms for your organisation. My experience is well suited to the job description's requirement, and I can start contributing from day one — that's how I'd **deliver results with positive impact** for your team.
 
 **中文对照**
-> 1️⃣ 我是全栈开发——Python、JavaScript、TypeScript、React、Node.js、小程序——前端、后端、数据库、CI/CD、代码仓库管理。这个岗位要的三件事我都做过：学习平台、小培训工具、技术文档和用户支持。2️⃣ **平台**：互寻岛教育小程序，我做了前端、后端和数据库——课程页、报名、资料共享。日活过千，数百位老师，现在还在跑。3️⃣ **工具**：漠河、齐齐哈尔、珠海的政府客户，我做了小型内部工具——角色权限、审核流程——省掉了大量重复的人工操作，现在还在跑。4️⃣ **文档和支持**：FrontPost 的文档是用多种语言原生写的——既给人看，也给 AI 自动化理解。内容涵盖用户需要知道什么、每个功能怎么用、细节怎么描述才清楚。我也回答用户问题、把反馈变成下一个版本——用英文工作对我来说很自然。5️⃣ 我本科是数据科学，有两篇数据库相关的论文发表在人工智能会议上，所以数据和统计对我来说不陌生。我也做 UI 设计——作品集里那些界面是我做的——平时也用 AI 工具提效。加上网络安全的背景，我也能把平台做得稳定、可用。所以我觉得自己挺适合这个岗位所要求的东西，也有信心把经验用在为你们做更好的平台上。
+> 1️⃣ 我是全栈开发——Python、JavaScript、TypeScript、React、Node.js、小程序——前端、后端、数据库、CI/CD、代码仓库管理。这个岗位要的三件事我都做过：学习平台、小培训工具、技术文档和用户支持。2️⃣ **平台**：互寻岛教育小程序，我做了前端、后端和数据库——课程页、报名、资料共享。日活过千，数百位老师，现在还在跑。3️⃣ **工具**：漠河、齐齐哈尔、珠海的政府客户，我的判断是先主动对接一线——和官员、工作人员坐在一起，看他们实际怎么干活——而不是照着需求文档猜。所以我围绕他们真实的工作流做了小型内部工具——角色权限、审核流程——省掉了大量重复的人工操作。这些工具按时交付，到现在一直稳定运行。4️⃣ **文档和支持**：FrontPost 的文档是用多种语言原生写的——既给人看，也给 AI 自动化理解。内容涵盖用户需要知道什么、每个功能怎么用、细节怎么描述才清楚。我也回答用户问题、把反馈变成下一个版本——用英文工作对我来说很自然。5️⃣ 我本科是数据科学，有两篇数据库相关的论文发表在人工智能会议上，所以数据和统计对我来说不陌生。我也做 UI 设计——作品集里那些界面是我做的——平时也用 AI 工具提效。加上网络安全的背景，我也能把平台做得稳定、可用。所以我觉得自己挺适合这个岗位所要求的东西，也有信心把经验用在为你们做更好的平台上。我的经历和岗位描述的要求很契合，我从第一天就能开始贡献——这就是我会为你们团队**取得有积极影响的成果**的方式。
 
 **追问**：Help an admin who finds the tool confusing? → I watch them use it, note where they get stuck, and fix that step, not just explain it.（看他怎么用，记下卡点，改那一步，而不只是解释。）
 **追问**：Learn a new tool fast? → I build one small real thing with it instead of only reading tutorials.（用它做个小东西，而不是只看教程。）
@@ -349,10 +360,10 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 >
 > 3️⃣ What I learned: **don't try to change how people work** — keep their way, and make it more efficient. Take care of how they feel too — ask if they're nervous, if they have time, if I've understood. Check with each other, and start with **a version they're willing to try**.
 >
-> 4️⃣ So I **kept the steps they knew**, and kept it simple. In the end we delivered on time, and it's still running.
+> 4️⃣ So my judgment was: **meet them where they are** — I kept the steps they knew, and kept it simple. In the end we delivered on time, and it's still running today. I think that's **inclusion** in practice — starting from how people already work, not from how I'd like them to.
 
 **中文对照**
-> 1️⃣ 漠河项目里我是全栈工程师。产品是我们学校实验室做的，我的职责就是直接和当地官员、社区工作人员对接，弄清他们真正需要什么。2️⃣ 他们平时用**纸质表格和 Excel**，对新系统心里**没底**。所以我没去教他们该怎么干活，而是坐下来请他们把每天的流程走一遍给我看，再一起聊哪些地方需要改。3️⃣ 我学到的是：**不要试图改变别人干活的方式**，而是保留他们的习惯，让它在原来的路子上更高效；也要照顾情绪，问问他们紧不紧张、有没有时间、我有没有理解对；互相确认，从一个他们愿意试的版本开始。4️⃣ 所以我**保留了熟悉的步骤**，也做得简单。最后按时交付，现在还在跑。
+> 1️⃣ 漠河项目里我是全栈工程师。产品是我们学校实验室做的，我的职责就是直接和当地官员、社区工作人员对接，弄清他们真正需要什么。2️⃣ 他们平时用**纸质表格和 Excel**，对新系统心里**没底**。所以我没去教他们该怎么干活，而是坐下来请他们把每天的流程走一遍给我看，再一起聊哪些地方需要改。3️⃣ 我学到的是：**不要试图改变别人干活的方式**，而是保留他们的习惯，让它在原来的路子上更高效；也要照顾情绪，问问他们紧不紧张、有没有时间、我有没有理解对；互相确认，从一个他们愿意试的版本开始。4️⃣ 所以我的判断是：**从他们所在的地方出发**——保留他们熟悉的步骤，也做得简单。最后按时交付，到现在还在跑。我觉得这就是**包容力**的实践——从别人已经习惯的工作方式出发，而不是从我希望他们怎样出发。
 
 **追问**：What if they still resisted? → I'd ask what felt threatening, not just what was confusing, and find a version they're willing to start with.（问他们担心什么，不只是哪里不懂，找一个他们愿意开始的版本。）
 
@@ -365,50 +376,50 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 **逻辑**：1️⃣ 优点一句 → 2️⃣ 三个缺点，每个配补法 → 3️⃣ 收尾
 
 **EN**
-> 1️⃣ I'm outgoing and open, and I take ownership. 2️⃣ Three work-related weaknesses: first, I **take on too much** instead of asking early — now I set checkpoints and ask for feedback before I get stuck. Second, I can **over-focus on the technical solution** and overlook how the user actually works — I fix this by sitting with users first and starting from their workflow. Third, my English is fine for daily work but in fast informal meetings I can **miss a nuance** — so I confirm decisions in writing and ask people to repeat. 3️⃣ None of these stops me from shipping, but knowing them helps me work better in a team.
+> 1️⃣ I'm an extrovert — inclusive, outgoing, and I take responsibility. 2️⃣ Three work-related weaknesses: first, I **take on too much** instead of asking early — now I set checkpoints and ask for feedback before I get stuck. Second, I can **over-focus on the technical solution** and overlook how the user actually works — I fix this by sitting with users first and starting from their workflow. Third, my English is fine for daily work, but in fast informal meetings I can **miss a nuance** — so if I'm not fully sure what's needed, I write down what I understand and send it to them in a message, so they can reply in a more specific way; that way I don't miss anything important and the work stays on the right track. 3️⃣ None of these stops me from shipping, but knowing them helps me work better in a team — I think that's part of **learning and developing**.
 
 **中文对照**
-> 1️⃣ 我性格外向、开放，也有担当。2️⃣ 三个和工作相关的缺点：一是**容易自己扛**、不早求助——现在设检查点、卡住前先问反馈；二是容易**太关注技术方案**、忽略用户实际怎么干活——补法是先和用户坐在一起、从他们流程出发；三是英文应付日常工作没问题，但快节奏非正式会议**可能漏听微妙之处**——所以重要决定用文字确认、不怕请对方重复。3️⃣ 这些都不影响我把事做成，但知道它们能让我在团队里做得更好。
+> 1️⃣ 我是个外向的人——包容、开朗、有担当。2️⃣ 三个和工作相关的缺点：一是**容易自己扛**、不早求助——现在设检查点、卡住前先问反馈；二是容易**太关注技术方案**、忽略用户实际怎么干活——补法是先和用户坐在一起、从他们流程出发；三是英文应付日常工作没问题，但快节奏非正式会议**可能漏听微妙之处**——所以如果我没完全确定对方要什么，我会把自己的理解写下来、用消息发给对方，请对方用更具体的方式回复，这样我不会漏掉重要信息，工作也走在正确方向上。3️⃣ 这些都不影响我把事做成，但知道它们能让我在团队里做得更好——我觉得这也是**学习与发展**的一部分。
 
 ### B2. A mistake? 一次错误
 
 **EN**
-> 1️⃣ In one project I treated a technical decision as a **debate to win** — I kept arguing after it was clear who would decide. 2️⃣ I should have **raised my concern once with evidence**, then committed fully. 3️⃣ Since then I state my view early, ask who decides, and once decided I focus on execution. 4️⃣ That's **accountability**: owning the mistake and changing how I work.
+> 1️⃣ In one project I treated a technical decision as a **debate to win** — I kept arguing after it was clear who would decide. 2️⃣ I should have **raised my concern once with evidence**, then committed fully. 3️⃣ The project still shipped on time, but I'd wasted energy and almost slowed the team down — so since then I state my view early, ask who decides, and once decided I focus on execution. 4️⃣ That's **accountability** to me: owning the mistake and changing how I work.
 
 **中文对照**
-> 1️⃣ 有个项目我把技术决策当成**要赢的辩论**，明明清楚谁决定还在坚持。2️⃣ 我本该**带依据提一次**然后全力执行。3️⃣ 之后我早点说想法、问清谁决定，决定后专心执行。4️⃣ 这就是**责任心**：认错并改做法。
+> 1️⃣ 有个项目我把技术决策当成**要赢的辩论**，明明清楚谁决定还在坚持。2️⃣ 我本该**带依据提一次**然后全力执行。3️⃣ 项目最后还是按时上线了，但我浪费了精力、还差点拖慢团队——所以从那以后我早点说想法、问清谁决定，决定后就专心执行。4️⃣ 这对我来说就是**责任心**：认错，然后改做法。
 
 ### B3. Many demands at once? 多任务同时到期
 
 **EN**
-> 1️⃣ At FrontPost, releases go live, so I protect the **critical path** first: core user flow and background jobs. 2️⃣ I split work into **must-ship and can-wait**, and tell the team early if something is at risk. 3️⃣ I'd rather **flag a risk on Monday** than explain a missed deadline on Friday.
+> 1️⃣ At FrontPost, releases go live, so I protect the **critical path** first: core user flow and background jobs. 2️⃣ I split work into **must-ship and can-wait**, and tell the team early if something is at risk. 3️⃣ I'd rather **flag a risk on Monday** than explain a missed deadline on Friday. That's how I **analyze and plan** so we keep delivering on time.
 
 **中文对照**
-> 1️⃣ FrontPost 版本直接上线，我先保**关键路径**：核心用户流程和后台任务。2️⃣ 把工作分成**必须上线**和**可以等**，有风险早告诉团队。3️⃣ 宁愿**周一提示风险**，也不想到周五解释延期。
+> 1️⃣ FrontPost 版本直接上线，我先保**关键路径**：核心用户流程和后台任务。2️⃣ 把工作分成**必须上线**和**可以等**，有风险早告诉团队。3️⃣ 宁愿**周一提示风险**，也不想到周五解释延期。这就是我**分析与规划**的方式，保证我们按时交付。
 
 ### B4. Career plan? 职业规划
 
 **EN**
-> 1️⃣ **Short term**, do this internship well and learn how CIFAL designs and delivers training. 2️⃣ **Medium term**, work on digital tools for education and public services. 3️⃣ **Long term**, combine engineering with international development, in an international organisation or a team that supports one.
+> 1️⃣ **Short term**, I want to do this internship well and really immerse myself in how CIFAL works — its culture, how it designs and delivers training, and how the digital side fits in. 2️⃣ **Medium term**, I want to build digital tools for education and public services, especially in an international setting. 3️⃣ **Long term**, I'd like to combine engineering with international development — grow into a role where I can contribute in an international organisation, or a team that supports one. I know a new environment comes with a lot to learn, and I'm ready to take on that challenge, grow into the role, and contribute with what I can do.
 
 **中文对照**
-> **短期**把实习做好、学 CIFAL 怎么设计交付培训；**中期**做教育和公共服务的数字工具；**长期**把工程和国际发展结合，在国际组织或支持它的团队里工作。
+> **短期**把实习做好，真正沉浸进去，了解 CIFAL 怎么运转——它的文化、怎么设计交付培训、数字化处于什么位置；**中期**做教育和公共服务的数字工具，尤其是在国际化环境里；**长期**把工程和国际发展结合——成长到能在国际组织、或支持它的团队里做出贡献的角色。我知道新环境有很多要学，我已经准备好迎接这个挑战，在岗位上成长起来，用自己的能力做出贡献。
 
 ### B5. Why select you? 为什么选你
 
 **EN**
-> Three things. 1️⃣ I can build products end to end — I'm full stack, and I led a four-person team as technical lead. 2️⃣ I work well with people: I'm genuinely interested in how others see a problem, and I deal with disagreement directly, about the work not the person. 3️⃣ I care about the mission — I've chosen public-good projects, and I want to learn how international programmes are delivered.
+> Three things. 1️⃣ I can build products end to end — I'm full stack, and I led a four-person team as technical lead. 2️⃣ I work well with people: I'm genuinely interested in how others see a problem, and I deal with disagreement directly, about the work not the person. 3️⃣ I care about the mission — I've chosen public-good projects, and I want to learn how international programmes are delivered. So I'm confident I can be useful from day one, and my experience is well suited to what this role needs.
 
 **中文对照**
-> 三点：1️⃣ 我能把产品从头做到尾——我是全栈，也带过四人团队做技术负责人；2️⃣ 我会和人合作——真的对别人怎么看问题感兴趣，分歧直接处理、对事不对人；3️⃣ 我在意使命——选的都是公共价值项目，也想学国际项目怎么交付。
+> 三点：1️⃣ 我能把产品从头做到尾——我是全栈，也带过四人团队做技术负责人；2️⃣ 我会和人合作——真的对别人怎么看问题感兴趣，分歧直接处理、对事不对人；3️⃣ 我在意使命——选的都是公共价值项目，也想学国际项目怎么交付。所以我有信心从第一天就能帮上忙，我的经历和这个岗位的需要也很契合。
 
 ### B6. Understand this role? 怎么理解岗位
 
 **EN**
-> 1️⃣ From the JD I see **three parts**: first, improve the online learning platform — course pages, sign-up, learning, assignments, feedback. Second, build small training tools — surveys, attendance check-in, automatic statistics, resource sharing. 2️⃣ Third, write documentation and support users so the team can run and maintain the tools themselves. 3️⃣ The key across all three **isn't technology** — it's fitting the way the team already works and **cutting manual work**.
+> 1️⃣ From the JD I see **three parts**: first, improve the online learning platform — course pages, sign-up, learning, assignments, feedback. Second, build small training tools — surveys, attendance check-in, automatic statistics, resource sharing. 2️⃣ Third, write documentation and support users so the team can run and maintain the tools themselves. 3️⃣ The key across all three **isn't technology** — it's fitting the way the team already works and **cutting manual work**. To do that I'd reach out to the frontline — talk to the programme staff and the learners — to see where it actually hurts, not just what's written in the spec.
 
 **中文对照**
-> 1️⃣ 从 JD 看是**三块**：优化线上学习平台（课程、报名、学习、作业、反馈）；做小培训工具（问卷、考勤打卡、数据自动统计、资料共享）；2️⃣ 写文档、给用户支持，让团队自己能运行维护；3️⃣ 三块关键都**不是技术**，而是贴合团队已有工作方式、**减少人工操作**。
+> 1️⃣ 从 JD 看是**三块**：优化线上学习平台（课程、报名、学习、作业、反馈）；做小培训工具（问卷、考勤打卡、数据自动统计、资料共享）；2️⃣ 写文档、给用户支持，让团队自己能运行维护；3️⃣ 三块关键都**不是技术**，而是贴合团队已有工作方式、**减少人工操作**。要做到这点，我会主动对接一线——和项目同事、学员聊，看真正卡在哪里，而不只是照着需求文档。
 
 ### B7. No clear instructions? 没有明确指令时
 
@@ -421,34 +432,34 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 ### B8. Language ability? 语言能力
 
 **EN**
-> I work in **English every day** — documentation, code review, issue discussions. My **IELTS speaking is 6.5**. I'm comfortable asking people to repeat or slow down, and I **confirm decisions in writing** so nothing is lost.
+> I work in **English every day** — documentation, code review, issue discussions. My **IELTS speaking is 6.5**. I'm comfortable asking people to repeat or slow down, and if I'm not fully sure what's needed, I write down what I understand and send it to them in a message to confirm — that way nothing important gets lost.
 
 **中文对照**
-> 我**每天用英文工作**：写文档、代码评审、讨论问题；**雅思口语 6.5**；请对方重复或说慢一点没问题，重要决定**用文字确认**不会漏。
+> 我**每天用英文工作**：写文档、代码评审、讨论问题；**雅思口语 6.5**；请对方重复或说慢一点没问题，如果没完全确定要什么，我会把自己的理解写下来、用消息发给对方确认——这样不会漏掉重要信息。
 
 ### B10. What does teamwork mean to you? 团队合作
 
 **EN**
-> For me teamwork is **three things**: 1️⃣ listen to others' ideas with real interest, because they often see what I don't; 2️⃣ when there's disagreement, deal with it directly, **about the work not the person**; 3️⃣ care about the people, not just the task — notice when someone has too much on and offer help. As technical lead at Huxun I assigned tasks weekly, tracked progress, and kept the plan visible. I'd rather **the team succeed** than be the one who's right. That's what teamwork means to me.
+> For me teamwork is **three things**: 1️⃣ listen to others' ideas with real interest, because they often see what I don't; 2️⃣ when there's disagreement, deal with it directly, **about the work not the person** — we're both **striving for a shared goal**, so it's never personal; 3️⃣ care about the people, not just the task — notice when someone has too much on and offer help. As technical lead at Huxun I assigned tasks weekly, tracked progress, and kept the plan visible so everyone knew how their piece moved us toward that shared goal. I'd rather **the team succeed** than be the one who's right. That's what teamwork means to me.
 
 **中文对照**
-> 团队合作对我是**三件事**：1️⃣ 真的有兴趣听别人的想法，他们常看到我看不到的；2️⃣ 有分歧直接处理、**对事不对人**；3️⃣ 在意人不只是任务——注意谁事情太多、主动帮忙。在互寻岛做技术负责人时我每周分任务、跟进度、让计划对所有人可见。我宁愿**团队成功**，而不是自己对。这就是我理解的团队合作。
+> 团队合作对我是**三件事**：1️⃣ 真的有兴趣听别人的想法，他们常看到我看不到的；2️⃣ 有分歧直接处理、**对事不对人**——我们其实都在**朝共同目标努力**，所以不是针对人；3️⃣ 在意人不只是任务——注意谁事情太多、主动帮忙。在互寻岛做技术负责人时我每周分任务、跟进度、让计划对所有人可见，让每个人都知道自己这一块怎么把我们推向那个共同目标。我宁愿**团队成功**，而不是自己对。这就是我理解的团队合作。
 
 ### B11. Explained something difficult. 解释难懂的事
 
 **EN**
-> At IJCNN in Rome I presented to an international audience, not all in my field. During questions one attendee showed my slides had been **too technical**. I didn't repeat the slide — I explained the idea **with a simple example**, spoke more slowly, and asked if that answered his question. Since then I start with **the plain-language version** and add detail only if people want it.
+> At IJCNN in Rome I presented to an international audience, not all in my field. During questions one attendee showed my slides had been **too technical**. I didn't repeat the slide — I explained the idea **with a simple example**, spoke more slowly, and asked if that answered his question. Since then I start with **the plain-language version** and add detail only if people want it. I think that's how I **communicate clearly** — meet the audience where they are.
 
 **中文对照**
-> 在罗马 IJCNN，我向不全是我领域的国际听众汇报。提问时有人表明我的幻灯片**太技术了**。我没有重复幻灯片，而是**用简单例子解释**、放慢语速、问他这样有没有回答。从那以后我解释技术工作都**先用大白话**，别人想听细节再展开。
+> 在罗马 IJCNN，我向不全是我领域的国际听众汇报。提问时有人表明我的幻灯片**太技术了**。我没有重复幻灯片，而是**用简单例子解释**、放慢语速、问他这样有没有回答。从那以后我解释技术工作都**先用大白话**，别人想听细节再展开。我觉得这就是我**清楚沟通**的方式——从听众所在的地方出发。
 
 ### B12. Coordinated a team. 协调团队
 
 **EN**
-> 1️⃣ At Huxun I was **technical lead** of a four-person team with one month to launch, so coordination mattered as much as code. 2️⃣ I ran **a weekly cycle**: agree scope, assign tasks, track progress to spot risks early; I also set the Git workflow so four people could work on the same code without colliding. 3️⃣ We launched in one month — five universities, hundreds of teachers, **1,000 daily users**. 4️⃣ Leading a small team means making the plan visible and dealing with problems before they grow. That's how I plan and keep a team moving.
+> 1️⃣ At Huxun I was **technical lead** of a four-person team with one month to launch, so coordination mattered as much as code. 2️⃣ I ran **a weekly cycle**: agree scope, assign tasks, track progress to spot risks early; I also set the Git workflow so four people could work on the same code without colliding. 3️⃣ We launched in one month — five universities, hundreds of teachers, **1,000 daily users**. 4️⃣ Leading a small team means keeping everyone **striving toward the shared goal**: make the plan visible, deal with problems before they grow, and make sure each person sees how their work moves us forward. That's how I plan and keep a team aligned — I'd call that **analyzing and planning** with a team.
 
 **中文对照**
-> 1️⃣ 互寻岛我是四人团队**技术负责人**，只有一个月上线，协调和写代码一样重要。2️⃣ 我**按周推进**：定范围、分任务、跟进度早点发现风险；还定了 Git 协作流程，四人改同一份代码不冲突。3️⃣ 一个月上线——五所大学、数百位老师、**日活一千**。4️⃣ 带小团队就是把计划做看得见、问题变大前处理掉。这就是我计划、带团队往前走的方式。
+> 1️⃣ 互寻岛我是四人团队**技术负责人**，只有一个月上线，协调和写代码一样重要。2️⃣ 我**按周推进**：定范围、分任务、跟进度早点发现风险；还定了 Git 协作流程，四人改同一份代码不冲突。3️⃣ 一个月上线——五所大学、数百位老师、**日活一千**。4️⃣ 带小团队就是让大家都**朝共同目标努力**：把计划做看得见、问题变大前处理掉，让每个人都清楚自己的活怎么推着我们往前走。这就是我计划、带团队对齐的方式——我管这叫带着团队一起**分析与规划**。
 
 **追问**：Someone fell behind? → [按真实填：把任务拆小，陪做一天。]
 **追问**：How did you assign tasks? → [按真实填：按每个人擅长的来，分配前先问对方。]
@@ -456,46 +467,46 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 ### B13. Friction with someone? 和别人有摩擦怎么调节
 
 **EN**
-> 1️⃣ If there's friction, I **deal with it early and directly**. 2️⃣ First I **check myself** — maybe I was unclear or too quick. 3️⃣ Then I talk privately, ask how they see it, and listen without defending myself. 4️⃣ I look for what we agree on and suggest a concrete way forward. 5️⃣ Then I let it go — with me it's usually a **short honest conversation**, not a long cold war. That's how I deal with friction — short and direct.
+> 1️⃣ If there's friction, I **deal with it early and directly**. 2️⃣ First I **check myself** — maybe I was unclear or too quick. 3️⃣ Then I talk privately, ask how they see it, and listen without defending myself. 4️⃣ I remind myself we're both **striving for a shared goal**, so I look for what we agree on and suggest a concrete way forward. 5️⃣ Then I let it go — with me it's usually a **short honest conversation**, not a long cold war. That's how I deal with friction — short and direct, because we're on the same side.
 
 **中文对照**
-> 1️⃣ 有摩擦我**早点当面处理**。2️⃣ **先检讨自己**：是不是没说清或太急。3️⃣ 私下聊，问对方怎么看，先听不辩解。4️⃣ 找共同点，提一个具体做法。5️⃣ 然后放下——跟我相处通常是**一次短的坦诚对话**，不是长期冷战。这就是我处理摩擦的方式——短、直接。
+> 1️⃣ 有摩擦我**早点当面处理**。2️⃣ **先检讨自己**：是不是没说清或太急。3️⃣ 私下聊，问对方怎么看，先听不辩解。4️⃣ 我提醒自己我们其实都在**朝共同目标努力**，所以找共同点，提一个具体做法。5️⃣ 然后放下——跟我相处通常是**一次短的坦诚对话**，不是长期冷战。这就是我处理摩擦的方式——短、直接，因为我们是同一阵线的。
 
 **追问**：Example? → 用 A6 技术分歧故事，重点讲“先听他的理由”。
 
 ### B14. Hard and soft skills? 硬技能和软技能
 
 **EN**
-> 1️⃣ **Hard skills**: **full-stack development** — Python, TypeScript, React, Node.js/NestJS, PostgreSQL, MongoDB, plus Git and Docker; I also write technical docs in English. 2️⃣ **Soft skills**: ownership, working across people who think differently, and explaining technical things simply — I'd rather ask and confirm than assume. 3️⃣ Huxun used both: I led architecture and the team, built the mini-program, and turned teacher feedback into features weekly. FrontPost: I own part of the product and document everything in English so others can pick it up.
+> 1️⃣ **Hard skills**: **full-stack development** — Python, TypeScript, React, Node.js/NestJS, PostgreSQL, MongoDB, plus Git and Docker; I also write technical docs in English. 2️⃣ **Soft skills**: ownership, working across people who think differently, and explaining technical things simply — I'd rather ask and confirm than assume. 3️⃣ Huxun used both: I led architecture and the team, built the mini-program, and turned teacher feedback into features weekly. FrontPost: I own part of the product and document everything in English so others can pick it up. I'm confident these skills let me **deliver results with positive impact** from early on.
 
 **中文对照**
-> 1️⃣ **硬技能**：**全栈开发**——Python、TypeScript、React、Node.js/NestJS、PostgreSQL、MongoDB，加 Git、Docker；也用英文写技术文档。2️⃣ **软技能**：有担当、能和想法不同的人合作、把技术讲简单——宁愿问清楚确认也不猜。3️⃣ 互寻岛两类都用到：主导架构和团队、做小程序、每周把老师反馈变功能；FrontPost：负责产品一部分，所有东西用英文文档记下来方便别人接手。
+> 1️⃣ **硬技能**：**全栈开发**——Python、TypeScript、React、Node.js/NestJS、PostgreSQL、MongoDB，加 Git、Docker；也用英文写技术文档。2️⃣ **软技能**：有担当、能和想法不同的人合作、把技术讲简单——宁愿问清楚确认也不猜。3️⃣ 互寻岛两类都用到：主导架构和团队、做小程序、每周把老师反馈变功能；FrontPost：负责产品一部分，所有东西用英文文档记下来方便别人接手。我有信心靠这些技能尽早**取得有积极影响的成果**。
 
 **追问**：One or two projects using these skills? → Huxun: hard = mini-program, NestJS, MongoDB; soft = leading team, turning feedback into features. FrontPost: hard = Android/iOS/web/backend; soft = English docs, async communication.
 
 ### B15. Expectations for this internship? 实习期待
 
 **EN**
-> 1️⃣ I expect to **learn** how CIFAL designs and delivers a training programme end to end, and how digital tools fit in. 2️⃣ I expect to **contribute early**: own one tool or improvement, document it, and hand it over so the team can run it without me. 3️⃣ I expect to **grow** — working in English with an international team, getting honest feedback, and seeing what capacity building looks like in practice.
+> 1️⃣ I expect to **learn** — to really immerse myself in how CIFAL designs and delivers a training programme end to end, and how digital tools fit in. 2️⃣ I expect to **contribute early**: own one tool or improvement, document it, and hand it over so the team can run it without me. 3️⃣ I expect to **grow** — to take on the challenge of fitting into an international environment, working in English with the team, getting honest feedback, and seeing what capacity building looks like in practice. I'm confident I can grow into this role and contribute with what I can do.
 
 **中文对照**
-> 1️⃣ 我期待**学** CIFAL 怎么从头到尾设计交付培训、数字工具处于什么位置；2️⃣ 期待**尽早贡献**：认领一个工具或改进，写好文档交接，让团队不用我也能跑；3️⃣ 期待**成长**——和国际团队用英文合作、得到坦诚反馈、亲眼看到能力建设在实践中什么样。
+> 1️⃣ 我期待**学**——真正沉浸进去，看 CIFAL 怎么从头到尾设计交付培训、数字工具处于什么位置；2️⃣ 期待**尽早贡献**：认领一个工具或改进，写好文档交接，让团队不用我也能跑；3️⃣ 期待**成长**——迎接融入国际化环境的挑战，和团队用英文合作、得到坦诚反馈、亲眼看到能力建设在实践中什么样。我有信心在这个岗位上成长起来，用自己的能力做出贡献。
 
 ### B16. Went above and beyond? 超额完成
 
 **EN**
-> 1️⃣ At Huxun my job was to build the mini-program, but the team was also promoting to universities with little time. 2️⃣ I **went beyond code**: **a weekly demo** so teachers could see progress and give feedback, plus a short **getting-started guide** so the least comfortable users could start without calling us. 3️⃣ That helped reach five universities and hundreds of teachers in one month. 4️⃣ Above and beyond means removing the next obstacle for the user, even if it's not my job — that's proactivity and user focus.
+> 1️⃣ At Huxun my job was to build the mini-program, but the team was also promoting to universities with little time. 2️⃣ I **went beyond code**: **a weekly demo** so teachers could see progress and give feedback, plus a short **getting-started guide** so the least comfortable users could start without calling us. 3️⃣ That helped reach five universities and hundreds of teachers in one month. 4️⃣ Above and beyond means removing the next obstacle for the user, even if it's not my job — that's proactivity and user focus, and how I **deliver results with positive impact**.
 
 **中文对照**
-> 1️⃣ 互寻岛我本职做小程序，但团队同时要在很短时间里推广到高校。2️⃣ 我**多做了**：**每周演示**让老师看进展给反馈，还写了**一页上手指南**让最不熟悉的人不用打电话就能开始。3️⃣ 帮我们一个月触达五所大学、数百位老师。4️⃣ 超额完成就是帮用户清掉下一个障碍，哪怕不在岗位职责里——这是主动性和以用户为中心。
+> 1️⃣ 互寻岛我本职做小程序，但团队同时要在很短时间里推广到高校。2️⃣ 我**多做了**：**每周演示**让老师看进展给反馈，还写了**一页上手指南**让最不熟悉的人不用打电话就能开始。3️⃣ 帮我们一个月触达五所大学、数百位老师。4️⃣ 超额完成就是帮用户清掉下一个障碍，哪怕不在岗位职责里——这是主动性和以用户为中心，也是我**取得有积极影响的成果**的方式。
 
 ### B17. Problem spotted early? 未雨绸缪
 
 **EN**
-> 1️⃣ Before launch I prepared **Kubernetes deployment configs** for the platform, even though user numbers were still small. 2️⃣ My cybersecurity background means I think about availability and failure modes from day one — so I left room to scale out and kept doing operations: **a Grafana dashboard** for monitoring and email alerts, so problems show up before users feel them. 3️⃣ When the real traffic peak came, we scaled smoothly instead of scrambling; the system stayed **highly available**, and we delivered on time. 4️⃣ So I don't over-build — I ship something that works now and has room to grow. That's how I build reliability in from day one.
+> 1️⃣ Before launch I prepared **Kubernetes deployment configs** for the platform, even though user numbers were still small. 2️⃣ My cybersecurity background means I think about availability and failure modes from day one — so I left room to scale out and kept doing operations: **a Grafana dashboard** for monitoring and email alerts, so problems show up before users feel them. 3️⃣ When the real traffic peak came, we scaled smoothly instead of scrambling; the system stayed **highly available**, and we delivered on time. 4️⃣ So I don't over-build — I ship something that works now and has room to grow. That's how I build reliability in from day one — I'd call that **accountability and professionalism** for the people who depend on the system.
 
 **中文对照**
-> 1️⃣ 上线前我就给平台准备好了 **Kubernetes 的部署配置**，尽管当时用户量还不大。2️⃣ 我的网络安全背景让我从第一天就考虑可用性和故障模式——所以我预留了扩展空间，并持续做运维：搭了 **Grafana 监控看板**和邮件告警，让问题在用户感知前就暴露出来。3️⃣ 后来真正的流量高峰到来时，我们平滑扩容、没有慌乱，系统保持**高可用**，也按时交付。4️⃣ 所以我不做过度搭建——先交出一个现在能用、又留好扩展空间的东西。这就是我从第一天就把可靠性建进去的方式。
+> 1️⃣ 上线前我就给平台准备好了 **Kubernetes 的部署配置**，尽管当时用户量还不大。2️⃣ 我的网络安全背景让我从第一天就考虑可用性和故障模式——所以我预留了扩展空间，并持续做运维：搭了 **Grafana 监控看板**和邮件告警，让问题在用户感知前就暴露出来。3️⃣ 后来真正的流量高峰到来时，我们平滑扩容、没有慌乱，系统保持**高可用**，也按时交付。4️⃣ 所以我不做过度搭建——先交出一个现在能用、又留好扩展空间的东西。这就是我从第一天就把可靠性建进去的方式——对依赖这个系统的人来说，我管这叫**责任心与专业性**。
 
 ### B18. Different from other organisations? 和其他国际组织有何不同
 
@@ -516,6 +527,7 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 ### B9. Questions for us? 你想问什么
 
 选 1–2 个：
+> （可选开场，不是问题）One thing I'll always do here: if I'm not fully sure what's needed, I write down what I understand and send it to you in a message, so you can reply in a more specific way — that way I don't miss anything important and the work stays on the right track.（我在这里会一直做的一件事：如果没完全确定要什么，我会把自己的理解写下来、用消息发给你，请你用更具体的方式回复——这样不会漏掉重要信息，工作也走在正确方向上。）
 > What would a typical week look like, and which digital tools are the top priority now?（实习生 typical 的一周？现在最优先的数字工具？）
 > How do you measure whether an internship has been successful, for the intern and for the team?（怎么衡量实习成功？对实习生和团队分别看什么？）
 > Is there anything you'd like me to prepare before the internship starts?（实习开始前希望我先准备什么？）
