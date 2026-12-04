@@ -5,12 +5,37 @@
 > 形式：英文为主，约 30 分钟，6–7 题，不考技术细节 ｜ **核心考察：是否适合境外国际化环境的工作**
 > 面试官：教育部中外人文交流中心 某老师
 
+**UNITAR — Our Mission（官方原文）**
+
+> We bridge gaps in knowledge and skills through impactful training, research and innovative learning solutions.
+>
+> **中文**：我们通过有影响力的培训、研究和创新学习方案，弥合知识与技能差距。
+>
+> **来源**：https://unitar.org/about/unitar/mission-vision-and-core-functions
+
 **怎么用**
 
-1. 第 1 节：现场能不能看资料。
-2. 第 3 节：最可能问哪 7 题。
-3. 第 4、5 节逐题练：先看中文和逻辑，再看英文，最后只看关键词开口说。
-4. 面试当天只看第 9 节速记卡。
+1. 开篇机构速览：先记住 CIFAL 的定位和五大主题，A2 / A3 / B18 都会用到。
+2. 第 1 节：现场能不能看资料。
+3. 第 3 节：最可能问哪 7 题。
+4. 第 4、5 节逐题练：先看中文和逻辑，再看英文，最后只看关键词开口说。
+5. 面试当天只看第 9 节速记卡。
+
+**开场必看｜CIFAL Bangkok 官方速览**
+
+> **官方英文（建议背 2–3 句）**
+>
+> Established in 2023, the International Training Centre for Authorities and Leaders in Bangkok (CIFAL Bangkok) is hosted by the Asian Institute of Technology in Bangkok, Thailand. It provides a range of learning opportunities and facilitates knowledge sharing between public servants and leaders from Asia-Pacific countries to strengthen capacities, improve the decision-making process, and encourage sustainable development.
+>
+> **Scope**: Asia-Pacific
+>
+> **Thematic areas**: Climate Change · Smart Communities · Water-Energy-Food · Infrastructure · Technology, Policy and Society
+>
+> **中文对照**
+>
+> CIFAL Bangkok（政府与管理者国际培训中心·曼谷）成立于 2023 年，由位于泰国曼谷的亚洲理工学院（AIT）承办。它提供一系列学习机会，促进亚太各国公务员与领导者之间的知识共享，以强化能力、改进决策过程、推动可持续发展。覆盖范围：亚太。主题领域：气候变化、智慧社区、水-能源-粮食、基础设施、技术、政策与社会。
+>
+> **一句话记忆**：UNITAR 的培训网络 → CIFAL Bangkok（2023、AIT 承办、服务亚太）→ 五大主题：气候、智慧社区、水-能源-粮食、基础设施、技术政策与社会；做法是能力建设，不是援助。
 
 ---
 
@@ -204,10 +229,10 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 
 ### A3. What do you know about CIFAL? 你了解 CIFAL 吗
 
-**逻辑**：1️⃣ 是什么（UNITAR 的培训网络、connector）→ 2️⃣ 曼谷中心（2023、AIT 承办、服务亚太）→ 3️⃣ 做什么（逐项列主题 + 能力建设而非援助）→ 4️⃣ 认同使命 + 数字化支持（对照 JD）（约 55–60 秒）
+**逻辑**：1️⃣ 是什么（UNITAR 的培训网络 + 使命、connector）→ 2️⃣ 曼谷中心（2023、AIT 承办、服务亚太）→ 3️⃣ 做什么（逐项列主题 + 能力建设而非援助）→ 4️⃣ 认同使命 + 数字化支持（对照 JD）（约 55–60 秒）
 
 **EN**
-> 1️⃣ CIFAL is the **training network of UNITAR** — the UN Institute for Training and Research, whose job is training and capacity building. It's a connector between governments, academia, business and civil society.
+> 1️⃣ CIFAL is the **training network of UNITAR** — the UN Institute for Training and Research, whose mission is to **bridge gaps in knowledge and skills** through impactful training, research and innovative learning solutions. CIFAL is how that mission reaches the ground — a connector between governments, academia, business and civil society.
 >
 > 2️⃣ CIFAL Bangkok is one of them — set up in **2023**, hosted by **AIT**, serving the Asia-Pacific.
 >
@@ -216,7 +241,7 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 > 4️⃣ So I really support this mission. As an intern, I'd work on the digital side — building the **learning platform and training tools**, end to end — and also write English docs to support their use.
 
 **中文对照**
-> 1️⃣ CIFAL 是 **UNITAR 的培训网络**，UNITAR 就是联合国训练研究所，专门做培训和能力建设。它是政府、学界、企业、民间社会之间的一个连接器。2️⃣ CIFAL Bangkok 是其中一个：**2023 年**成立，**AIT** 承办，服务亚太。3️⃣ 它主要做气候变化、智慧社区、水-能源-粮食、基础设施、技术政策与社会——都归在可持续性下面。做法是**能力建设，不是援助**：把官员培训出来，让他们自己主导。这里先说中文原话，再用英文解释：正如中国那句老话——授人以鱼，不如授人以渔——给你一条鱼只能吃一天，但教你钓鱼能吃一辈子。4️⃣ 所以我真的认同这个 mission。作为实习生，我会做数字化这块——把**学习平台和培训工具**从头做到尾——并写英文文档支持大家使用。
+> 1️⃣ CIFAL 是 **UNITAR 的培训网络**，UNITAR 就是联合国训练研究所，使命是通过有影响力的培训、研究和创新学习方案，**弥合知识与技能差距**。CIFAL 就是把这个使命落到各地的执行网络，也是政府、学界、企业、民间社会之间的一个连接器。2️⃣ CIFAL Bangkok 是其中一个：**2023 年**成立，**AIT** 承办，服务亚太。3️⃣ 它主要做气候变化、智慧社区、水-能源-粮食、基础设施、技术政策与社会——都归在可持续性下面。做法是**能力建设，不是援助**：把官员培训出来，让他们自己主导。这里先说中文原话，再用英文解释：正如中国那句老话——授人以鱼，不如授人以渔——给你一条鱼只能吃一天，但教你钓鱼能吃一辈子。4️⃣ 所以我真的认同这个 mission。作为实习生，我会做数字化这块——把**学习平台和培训工具**从头做到尾——并写英文文档支持大家使用。
 
 **追问**：What does CIFAL stand for? → Centre International de Formation des Autorités et Leaders — "authorities and leaders" is the point: the learners are officials, not students.（法语全称，中文译为「联合国训练研究所政府与管理者国际培训中心」——重点是“官员和领导者”，学员是决策者，不是学生。）
 **追问**：Which theme fits you best? → Technology policy and society, and smart communities — that's where software and data actually change how a city is run, and it's closest to what I build at FrontPost.（技术政策与社会、智慧社区——软件和数据真正改变城市治理的地方，也最接近我在 FrontPost 做的事。）
@@ -261,6 +286,26 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 > 1️⃣ 在互寻岛，我们四个人得尽快把 App 和平台做上线——基本只有一个月。需求一直在变，同时还得往高校推广——找渠道、拉老师和学生注册。2️⃣ 我是技术负责人、全栈，既写代码也组织工作。我的判断是：不可能一次全做完，所以先把首版范围冻结，把事情全分成 **P0、P1、P2**——哪些现在必须上线、哪些能等一周、哪些能等一个月。前两周用来学框架、搭团队、走审批；后两周做产品。我把每个任务分给对的人，需求变了就持续调整计划——但不让团队慢下来。3️⃣ **一个月后**就上线了——在杭州，推广到**五所大学**，**数百名老师和学生**，**日活过千**，到现在还在跑。4️⃣ 事情变化快的时候我就是这样适应的——保住必须上线的、把任务分给对的人、跟上团队节奏。我觉得这体现了我在变化中**适应与创新**的能力。
 
 **追问**：What did you cut? → 说出具体功能、告诉了谁、对方什么反应。
+
+**备选故事（个人经历）：开罗机场护照**（约 60–65 秒；想讲一个真实、跨语言的突发状况时用）
+
+**EN**
+> 1️⃣ A few years ago I was at Cairo airport, going through security, and when I reached for my passport it wasn't there. My flight was about to board, and for a moment I panicked.
+>
+> 2️⃣ Then I stopped myself and thought: where did I last have it? I realised I had probably left it at the hotel. I called the front desk. Neither of us had perfect English, so I used the simplest words — my room number, where I thought the passport was, what it looked like. I tried to say things as clearly as I could, and I kept checking that she understood — repeating the key details until she found it. The line wasn't good and it was a mess, but we confirmed the important things. Then we arranged for someone to bring it to the airport, and I paid for the delivery and thanked her. I waited at the gate.
+>
+> 3️⃣ It arrived before boarding, and I caught my flight. Since then, I always check for important documents before I leave a place. And I learned that in a sudden change, panic doesn't help — calm down, find the last point, and express myself as clearly as I can, then confirm the other person understands. I think that's how I adapt when things change.
+
+**中文对照**
+> 1️⃣ 几年前在开罗机场，我过安检时一摸口袋，护照不见了。航班马上就要登机，我一下子慌了。2️⃣ 但我强迫自己停下来想：最后一次拿护照是在哪？我意识到很可能落在酒店了。我打电话给前台。我们俩英文都不算好，所以我尽量用最简单的词——房间号、护照可能在哪、长什么样。我尽可能把话说明白，也反复确认她有没有听懂——关键信息一遍遍对，直到她找到。电话信号也不好，整个过程一团乱麻，但重要的事都确认了。然后我们安排人把护照送到机场，我付了报酬、道了谢，在登机口等。3️⃣ 护照在登机前送到，我赶上了航班。从那以后，我离开任何地方前都会检查重要证件。我也学到：突发状况下慌没用——先冷静，找到最后一个线索，尽可能把话说明白，再确认对方理解。我觉得这就是我面对变化时的适应方式。
+
+**为什么可用**：突发（安检口发现护照不见）→ 情绪管理（慌，但很快冷静）→ 判断（回想最后位置）→ 跨语言沟通（尽可能说清楚 + 确认对方理解）→ 行动（联系酒店、安排送达）→ 结果（登机）→ 复盘（离开前检查）。它比工作故事更直接地证明“境外环境 + 英语不完美也能把事说清”。
+
+**注意**：这是个人旅行故事，不是工作故事。如果面试官明显想听工作场景，先用上面的 Huxun 主答案；如果想展示真实的跨文化应变，再用这个。别把它讲成“我英语很好”，重点是“英语不完美，但我会尽可能表达清楚，并确认对方理解”。
+
+**追问**：Why did you leave it at the hotel? → I was in a hurry and didn't check before I left. That's the mistake I fixed — now I check documents before leaving any place.（当时太赶，走前没检查。这正是我改掉的问题——现在离开任何地方前都会检查证件。）
+**追问**：What exactly did you say? → Simple words: my room number, where I thought the passport was, what it looked like. Then I repeated the key details back to confirm.（用最简单的词：房间号、可能的位置、护照长什么样；再把关键信息重复一遍确认。）
+**追问**：How did you stay calm? → I told myself panic doesn't solve anything. I found the last place I had it, then took one step at a time.（告诉自己慌没用；找到最后一个线索，一步一步来。）
 
 ### A6. Disagreement? 意见分歧
 
@@ -495,18 +540,32 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 ### B16. Went above and beyond? 超额完成
 
 **EN**
-> 1️⃣ At Huxun my job was to build the mini-program, but the team was also promoting to universities with little time. 2️⃣ I **went beyond code**: **a weekly demo** so teachers could see progress and give feedback, plus a short **getting-started guide** so the least comfortable users could start without calling us. 3️⃣ That helped reach five universities and hundreds of teachers in one month. 4️⃣ Above and beyond means removing the next obstacle for the user, even if it's not my job — that's proactivity and user focus, and how I **deliver results with positive impact**.
+> 1️⃣ At Huxun my job was to build the education mini-program. But I went beyond the brief: before launch, I built **i18n** in — multi-language support — even though our first users were all Chinese and no one had asked for it yet.
+>
+> 2️⃣ I also prepared the platform for growth: **Kubernetes deployment configs**, a **Grafana dashboard** and email alerts, all set up before traffic was high.
+>
+> 3️⃣ When **DAU and active users surged**, the server **scaled successfully and stayed stable** — no outage, no scramble — and the product could serve users in different languages. That helped us reach five universities and hundreds of teachers in the first month.
+>
+> 4️⃣ To me, above and beyond means removing the next obstacle before it appears — not just shipping what's in the spec. That's proactivity and user focus, and how I **deliver results with positive impact**.
 
 **中文对照**
-> 1️⃣ 互寻岛我本职做小程序，但团队同时要在很短时间里推广到高校。2️⃣ 我**多做了**：**每周演示**让老师看进展给反馈，还写了**一页上手指南**让最不熟悉的人不用打电话就能开始。3️⃣ 帮我们一个月触达五所大学、数百位老师。4️⃣ 超额完成就是帮用户清掉下一个障碍，哪怕不在岗位职责里——这是主动性和以用户为中心，也是我**取得有积极影响的成果**的方式。
+> 1️⃣ 互寻岛我本职是做教育小程序。但我多走了一步：上线前就把 **i18n**（多语言支持）做进去了——尽管第一批用户都是中文用户，也没人要求。2️⃣ 我也提前为增长做准备：**Kubernetes 部署配置**、**Grafana 监控看板**和邮件告警，都是在流量还小的时候搭好的。3️⃣ 后来 **DAU 和活跃用户大量涌入**时，服务器**成功扩容并保持稳定**——没有宕机、没有手忙脚乱，产品也能服务不同语言的用户。这帮我们第一个月触达五所大学、数百位老师。4️⃣ 对我来说，超额完成就是提前清掉下一个障碍，而不只是交付需求文档里的东西——这是主动性和以用户为中心，也是我**取得有积极影响的成果**的方式。
 
 ### B17. Problem spotted early? 未雨绸缪
 
 **EN**
-> 1️⃣ Before launch I prepared **Kubernetes deployment configs** for the platform, even though user numbers were still small. 2️⃣ My cybersecurity background means I think about availability and failure modes from day one — so I left room to scale out and kept doing operations: **a Grafana dashboard** for monitoring and email alerts, so problems show up before users feel them. 3️⃣ When the real traffic peak came, we scaled smoothly instead of scrambling; the system stayed **highly available**, and we delivered on time. 4️⃣ So I don't over-build — I ship something that works now and has room to grow. That's how I build reliability in from day one — I'd call that **accountability and professionalism** for the people who depend on the system.
+> 1️⃣ Before launch, the problem I spotted early was capacity: if a promotion brought a **surge of DAU and active users**, the server could fall over — and a single-language product would limit who could use it.
+>
+> 2️⃣ So I prepared before the risk arrived: I built **i18n** in from the start, and set up **Kubernetes scaling, Grafana monitoring and email alerts** while traffic was still small. My cybersecurity background makes me think about failure modes from day one.
+>
+> 3️⃣ When the real surge came, the server **scaled successfully and kept running**; problems showed up in monitoring before users felt them. We stayed **highly available** and delivered on time.
+>
+> 4️⃣ That's how I spot a problem early — think about what could break, prepare the capacity and the reach, and keep the system running. I'd call that **accountability and professionalism** for the people who depend on it.
 
 **中文对照**
-> 1️⃣ 上线前我就给平台准备好了 **Kubernetes 的部署配置**，尽管当时用户量还不大。2️⃣ 我的网络安全背景让我从第一天就考虑可用性和故障模式——所以我预留了扩展空间，并持续做运维：搭了 **Grafana 监控看板**和邮件告警，让问题在用户感知前就暴露出来。3️⃣ 后来真正的流量高峰到来时，我们平滑扩容、没有慌乱，系统保持**高可用**，也按时交付。4️⃣ 所以我不做过度搭建——先交出一个现在能用、又留好扩展空间的东西。这就是我从第一天就把可靠性建进去的方式——对依赖这个系统的人来说，我管这叫**责任心与专业性**。
+> 1️⃣ 上线前我提前看到的问题是容量：如果一次推广带来 **DAU 和活跃用户激增**，服务器可能扛不住；而且只有单一语言的产品会限制谁能用。2️⃣ 所以我在风险到来前就准备：一开始就把 **i18n** 做进去，并在流量还小时搭好 **Kubernetes 扩容、Grafana 监控和邮件告警**。网络安全的背景让我从第一天就考虑故障模式。3️⃣ 真正的流量高峰到来时，服务器**成功扩容、持续运行**；问题在用户感知前就出现在监控里。我们保持**高可用**，也按时交付。4️⃣ 这就是我提前发现问题的做法——想清楚哪里会坏，提前准备容量和覆盖面，让系统持续运行。对依赖它的人来说，我管这叫**责任心与专业性**。
+
+**注意**：B16 和 B17 共用同一个项目，但落点不同——B16 讲“没人要求，我主动多做”；B17 讲“我提前预判到风险”。如果两题都被问到，先讲 B16 的主动多做，再讲 B17 的风险预判，不要逐字重复。
 
 ### B18. Different from other organisations? 和其他国际组织有何不同
 
@@ -700,6 +759,7 @@ C1 负面反馈｜C2 多任务优先级｜C3 和上级不一致｜C4 学员数�
 - ScreenReady：UNICEF behavioural interview https://getscreenready.com/blog/unicef-behavioural-interview-competencies-and-how-to-answer
 - UNITAR：CIFAL Bangkok 介绍 https://www.unitar.org/about/offices-training-centres-around-world/cifal-bangkok
 - UNITAR：The Institute（使命/愿景/五大工作流/服务对象）https://unitar.org/about/unitar/institute
+- UNITAR：Mission, Vision and Core Functions（Our Mission 官方原文）https://unitar.org/about/unitar/mission-vision-and-core-functions
 - UNITAR：CIFAL Global Network（枢纽/connector 定位）https://unitar.org/sustainable-development-goals/people/our-portfolio/cifal-global-network
 - CIFAL Global Network 官网（2025 共 32 个中心）https://cifal-global-network.org/
 - AIT：CIFAL Bangkok 承办方页面 https://ait.ac.th/centre/cifal-international-training-centre-for-authorities-and-leaders/
