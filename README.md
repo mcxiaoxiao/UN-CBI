@@ -15,7 +15,7 @@
 1. **推荐报名**：通过教育部中外人文交流中心「高层次国际组织实习项目」提交材料。
 2. **初面**：CDC Learning（曼谷）Unit 1 线上面试（英文为主），考察技术匹配度与跨文化协作能力。
 3. **简历修改**：初面通过后，按面试官发来的国际组织通用简历模板修改简历，限期提交。
-4. **终面**：等待组织安排终面。
+4. **终面**：已进入终面（实习单位 CIFAL Bangkok 主导，英文为主）；准备材料见 [interview/cifal-bangkok-final-round-prep.md](interview/cifal-bangkok-final-round-prep.md)。
 5. **实习签证**：终面通过后办理泰国实习签证（免签仅限旅游，实习需专门签证），预计 **2 月中旬–2 月底** 出签。
 6. **到岗实习**：须在**春季学期前**完成，不接受推迟到暑假。
 
@@ -34,8 +34,10 @@ UN-CBI/
 │   └── templates/
 │       └── UN_CV_Template_Sample.docx                      ← 面试官发来的国际组织通用简历模板
 ├── interview/
-│   ├── cifal-bangkok-interview-prep.md                     ← 面试准备手册（押题 + 中英快答）
-│   └── cifal-bangkok-first-round-debrief.md                ← 初面纪要（精简版 + 流程/签证时间线）
+│   ├── cifal-bangkok-interview-prep.md                     ← 初面准备手册（押题 + 中英快答）
+│   ├── cifal-bangkok-first-round-debrief.md                ← 初面纪要（精简版 + 流程/签证时间线）
+│   ├── cifal-bangkok-final-round-prep.md                   ← 终面准备（初面精简 + ⭐终面重点）
+│   └── CIFAL_Bangkok_终面准备.pdf                          ← 打印版 A4 9 页（简洁排版，⭐ 高亮，重点加粗）
 └── README.md
 ```
 
@@ -86,9 +88,13 @@ UN-CBI/
 
 `cifal-bangkok-first-round-debrief.md` — 初面通过后的精简纪要，含问答要点（中英）、面试官反馈、招聘流程与实习签证时间线（2 月中–2 月底出签、春季前完成、不推暑假）、以及下周二 18:00 前提交简历的行动项。
 
+### 终面手册
+
+`cifal-bangkok-final-round-prep.md` — 终面准备（完整精简版）：已确认面试信息（12/22 17:00、Zoom 约 40 分钟、两人同场、Director + 项目负责人）、机构与岗位速查、答题规则与故事库、初面 A/B/C 类题简版、⭐ 12 道终面重点题（中英对照）、到岗与签证口径、当天清单、面试前确认事项。
+
 ## 脱敏说明
 
 - 历史材料中的姓名、手机号、邮箱、证件号码等已替换为占位或遮盖；
 - 新版英文简历为提交版，保留真实姓名与联系方式（见上方隐私提示）；
 - 雅思成绩单、作品集使用 redaction 方式遮盖并重建；
-- 面试手册中的腾讯会议号、会议链接及个人姓名已删除或替换。
+- 面试手册中的腾讯会议号、会议链接及个人姓名已删除或替换；终面 Zoom 链接与密码不入库。
