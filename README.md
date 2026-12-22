@@ -9,6 +9,8 @@
 仓库收录了英文简历、英文求职信、作品集、雅思学术类成绩证明，以及面试准备手册、初面纪要和终面纪要，便于集中查看申请思路、项目经历、面试过程与材料迭代。
 
 > **最新状态（2026-12-22 晚）**：终面已于 12/22 17:00（曼谷时间）在 Zoom 完成，两位候选人同场，CIFAL Bangkok 主任与项目负责人主持；现场信号正面，**疑似同批两人都接收，正式结果与到达时间以邮箱 offer/邀请信为准**。收到信后凭以办理泰国实习签证（目标 2 月中–2 月底出签），随后走导师/学院校内派出程序，报销资助问题后续再议。详见 [终面纪要](interview/cifal-bangkok-final-round-debrief.md)。
+>
+> **CSC 资助申请（2026-12-22 新增）**：拟走国家留学基金委「国际组织实习项目·单位或个人自行联系渠道」，须经哈工大研究生院推荐，目标抢 2027 年 1 月评审批次；雅思 6.5 已达标，关键前提是拿到符合 CSC 要素的录用信 + ToR，并完成 CIFAL Bangkok（UNITAR 网络、hosted by AIT）的单位资格预审。完整调研、材料清单、咨询邮件模板与研修计划初稿见 [CSC 申请指南](csc/2027-csc-internship-application-guide.md)。
 
 > ⚠️ 隐私提示：新版英文简历为**提交版**，含真实姓名与联系方式；若仓库保持公开，请注意个人信息暴露风险，必要时将仓库设为 Private。其余历史材料中的敏感信息已做脱敏处理。
 
@@ -20,8 +22,9 @@
 4. **终面（已完成）**：**12/22 17:00 曼谷 / 18:00 北京** Zoom 线上面试，两位候选人同场轮流作答，CIFAL Bangkok 主任（AIT Extension 执行总监）与项目负责人主持；现场反馈正面，疑似两人同批接收，**正式结果与到达日期等待邮箱通知**。真实流程与后续行动见 [终面纪要](interview/cifal-bangkok-final-round-debrief.md)，押题素材见 [终面准备手册](interview/cifal-bangkok-final-round-prep.md)。
 5. **录用信与实习签证**：收到正式 offer / acceptance / invitation letter 并核对到岗日期后，凭信办理**泰国实习类签证**（免签仅限旅游，实习需专门签证，具体类别材料以泰方最新要求为准），目标 **2 月中旬–2 月底** 出签。
 6. **校内派出与到岗**：拿到录用信后向导师/学院申请，完成学校派出、请假/学分与出境报备等程序；实习约 3 个月，须在**春季学期前**完成，不接受推迟到暑假。报销资助问题待明确政策后办理，票据先行留存。
+7. **CSC 资助（并行准备）**：拿到录用信后，如单位资格与实习期限符合要求，通过哈工大研究生院申报 CSC「国际组织实习项目（单位或个人渠道）」，按月评审（每月 10 日网报 / 15 日学校推荐），资助标准按美元 2400 美元/月 + 一次往返国际旅费；目标 1 月批次，签证与派出手续不等录取结果。详见 [CSC 申请指南](csc/2027-csc-internship-application-guide.md)。
 
-详细初面记录见 [interview/cifal-bangkok-first-round-debrief.md](interview/cifal-bangkok-first-round-debrief.md)；终面记录见 [interview/cifal-bangkok-final-round-debrief.md](interview/cifal-bangkok-final-round-debrief.md)。
+详细初面记录见 [interview/cifal-bangkok-first-round-debrief.md](interview/cifal-bangkok-first-round-debrief.md)；终面记录见 [interview/cifal-bangkok-final-round-debrief.md](interview/cifal-bangkok-final-round-debrief.md)；CSC 资助调研与材料包见 [csc/2027-csc-internship-application-guide.md](csc/2027-csc-internship-application-guide.md)。
 
 ## 目录结构
 
@@ -41,6 +44,8 @@ UN-CBI/
 │   ├── cifal-bangkok-final-round-prep.md                   ← 终面准备（初面精简 + ⭐终面重点，答题素材库）
 │   ├── cifal-bangkok-final-round-debrief.md                ← 终面纪要（12/22 真实流程/现场信号/offer→签证→校内流程，脱敏）
 │   └── CIFAL_Bangkok_终面准备.pdf                          ← 打印版 A4 9 页（简洁排版，⭐ 高亮，重点加粗）
+├── csc/
+│   └── 2027-csc-internship-application-guide.md           ← CSC 国际组织实习资助调研+个人申请准备包（资格/时间线/材料/邮件模板/研修计划初稿）
 └── README.md
 ```
 
@@ -99,6 +104,12 @@ UN-CBI/
 
 `cifal-bangkok-final-round-debrief.md` — 12/22 终面后的真实复盘（脱敏版）：截图可证的现场流程（轮流自我介绍、主任对 CIFAL/AIT Extension 定位与实习生工作的长段介绍、2 月到岗确认）、现场正面信号与论文口径等复盘注意点、"疑似两人同批接收、以邮件为准"的结果判断，以及 **offer/邀请信 → 泰国实习签证 → 导师与校内派出程序 → 报销票据** 的完整后续链路和行动清单。正式问答环节未被截图覆盖，纪要中已明确标注待补。
 
+## csc/
+
+### CSC 国际组织实习资助申请指南
+
+`csc/2027-csc-internship-application-guide.md` — 面向本人情况的 CSC「国际组织实习项目（单位或个人自行联系渠道）」调研与准备包：官方规则与资助标准（泰国按 2400 美元/月 + 往返机票）、个人条件核对（雅思 6.5 已达标）、**CIFAL Bangkok 双主体资格风险与三级预审方案**（UNITAR 官网列名、hosted by AIT、国内高校先例）、1 月批次 vs 先到岗后补报两条时间策略、与教育部中心项目资助/报销的冲突核查、10 项申请材料就绪度表、给哈工大研究生院与 CIFAL 外方的两封现成邮件、CSC 研修计划中文初稿、本周行动清单与全部官方链接。
+
 ## 脱敏说明
 
 - 历史材料中的姓名、手机号、邮箱、证件号码等已替换为占位或遮盖；
@@ -106,3 +117,4 @@ UN-CBI/
 - 雅思成绩单、作品集使用 redaction 方式遮盖并重建；
 - 面试手册中的腾讯会议号、会议链接及个人姓名已删除或替换；终面 Zoom 链接与密码不入库。
 - 终面纪要中另一位候选人、面试官全名及现场转写截图均不入库，统一以角色代称（主任/J、项目负责人 R、另一位候选人）；原始长截图与 offer/签证等含个人信息的文件只保存在仓库外的私人目录。
+- CSC 指南不写身份证号、护照号、考生号、学号与私人联系方式（邮件模板中以【】占位）；CSC 网申表、证件扫描件、协议书、银行卡等敏感材料一律不提交本公开仓库。
