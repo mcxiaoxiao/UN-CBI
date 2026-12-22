@@ -3,6 +3,8 @@
 <p class="meta">调研日期 <strong>2026-12-22</strong>　·　目标岗位：CIFAL Bangkok（UNITAR CIFAL 网络，hosted by AIT，泰国曼谷）　·　渠道：CSC「国际组织实习项目——单位或个人自行联系渠道」　·　状态：<strong>等待正式 offer/邀请信，先备材料与校内沟通</strong></p>
 
 > 政策依据为 CSC《2026 年国际组织实习项目指南》（2025-12-31 发布）及官方 FAQ/材料说明。**2027 年新版指南预计 2026-12-31 前后在 [csc.edu.cn](https://www.csc.edu.cn/) 发布，正式网报前必须逐条核对新版**（年龄截止日期、资助标准、材料清单可能微调）。
+>
+> 📅 **要直接看日期和行动表**：见配套的 [倒排 Timeline 与政策依据计划表](./2027-csc-timeline-and-policy-plan.md)（CSC 月度节点 × 哈工大校内流程 × 泰国签证，含按周计划、红线测算和待确认问题）。
 
 ---
 
