@@ -4,9 +4,11 @@
 
 本仓库整理的是申请 **UNITAR CIFAL Bangkok「培训数字化应用开发」（Training Digital Application Development）实习** 的申请材料与面试准备。
 
-该岗位通过 **教育部中外人文交流中心「高层次国际组织实习项目」** 推荐，由 CDC Learning（曼谷）Unit 1 进行初面与终面，关注培训场景下的数字化工具建设——包括在线学习平台、培训注册与资源管理、技术文档和用户支持等。
+该岗位通过 **教育部中外人文交流中心「高层次国际组织实习项目」** 推荐：初面由 CDC Learning（曼谷）Unit 1 主持，终面由用人方 **CIFAL Bangkok（AIT Extension）主任与项目负责人** 主持，关注培训场景下的数字化工具建设——包括在线学习平台、培训注册与资源管理、技术文档和用户支持等。
 
-仓库收录了英文简历、英文求职信、作品集、雅思学术类成绩证明，以及面试准备手册和初面纪要，便于集中查看申请思路、项目经历、面试过程与材料迭代。
+仓库收录了英文简历、英文求职信、作品集、雅思学术类成绩证明，以及面试准备手册、初面纪要和终面纪要，便于集中查看申请思路、项目经历、面试过程与材料迭代。
+
+> **最新状态（2026-12-22 晚）**：终面已于 12/22 17:00（曼谷时间）在 Zoom 完成，两位候选人同场，CIFAL Bangkok 主任与项目负责人主持；现场信号正面，**疑似同批两人都接收，正式结果与到达时间以邮箱 offer/邀请信为准**。收到信后凭以办理泰国实习签证（目标 2 月中–2 月底出签），随后走导师/学院校内派出程序，报销资助问题后续再议。详见 [终面纪要](interview/cifal-bangkok-final-round-debrief.md)。
 
 > ⚠️ 隐私提示：新版英文简历为**提交版**，含真实姓名与联系方式；若仓库保持公开，请注意个人信息暴露风险，必要时将仓库设为 Private。其余历史材料中的敏感信息已做脱敏处理。
 
@@ -15,11 +17,11 @@
 1. **推荐报名**：通过教育部中外人文交流中心「高层次国际组织实习项目」提交材料。
 2. **初面**：CDC Learning（曼谷）Unit 1 线上面试（英文为主），考察技术匹配度与跨文化协作能力。
 3. **简历修改**：初面通过后，按面试官发来的国际组织通用简历模板修改简历，限期提交。
-4. **终面**：已进入终面（实习单位 CIFAL Bangkok 主导，英文为主）；准备材料见 [interview/cifal-bangkok-final-round-prep.md](interview/cifal-bangkok-final-round-prep.md)。
-5. **实习签证**：终面通过后办理泰国实习签证（免签仅限旅游，实习需专门签证），预计 **2 月中旬–2 月底** 出签。
-6. **到岗实习**：须在**春季学期前**完成，不接受推迟到暑假。
+4. **终面（已完成）**：**12/22 17:00 曼谷 / 18:00 北京** Zoom 线上面试，两位候选人同场轮流作答，CIFAL Bangkok 主任（AIT Extension 执行总监）与项目负责人主持；现场反馈正面，疑似两人同批接收，**正式结果与到达日期等待邮箱通知**。真实流程与后续行动见 [终面纪要](interview/cifal-bangkok-final-round-debrief.md)，押题素材见 [终面准备手册](interview/cifal-bangkok-final-round-prep.md)。
+5. **录用信与实习签证**：收到正式 offer / acceptance / invitation letter 并核对到岗日期后，凭信办理**泰国实习类签证**（免签仅限旅游，实习需专门签证，具体类别材料以泰方最新要求为准），目标 **2 月中旬–2 月底** 出签。
+6. **校内派出与到岗**：拿到录用信后向导师/学院申请，完成学校派出、请假/学分与出境报备等程序；实习约 3 个月，须在**春季学期前**完成，不接受推迟到暑假。报销资助问题待明确政策后办理，票据先行留存。
 
-详细初面记录见 [interview/cifal-bangkok-first-round-debrief.md](interview/cifal-bangkok-first-round-debrief.md)。
+详细初面记录见 [interview/cifal-bangkok-first-round-debrief.md](interview/cifal-bangkok-first-round-debrief.md)；终面记录见 [interview/cifal-bangkok-final-round-debrief.md](interview/cifal-bangkok-final-round-debrief.md)。
 
 ## 目录结构
 
@@ -36,7 +38,8 @@ UN-CBI/
 ├── interview/
 │   ├── cifal-bangkok-interview-prep.md                     ← 初面准备手册（押题 + 中英快答）
 │   ├── cifal-bangkok-first-round-debrief.md                ← 初面纪要（精简版 + 流程/签证时间线）
-│   ├── cifal-bangkok-final-round-prep.md                   ← 终面准备（初面精简 + ⭐终面重点）
+│   ├── cifal-bangkok-final-round-prep.md                   ← 终面准备（初面精简 + ⭐终面重点，答题素材库）
+│   ├── cifal-bangkok-final-round-debrief.md                ← 终面纪要（12/22 真实流程/现场信号/offer→签证→校内流程，脱敏）
 │   └── CIFAL_Bangkok_终面准备.pdf                          ← 打印版 A4 9 页（简洁排版，⭐ 高亮，重点加粗）
 └── README.md
 ```
@@ -90,7 +93,11 @@ UN-CBI/
 
 ### 终面手册
 
-`cifal-bangkok-final-round-prep.md` — 终面准备（完整精简版）：已确认面试信息（12/22 17:00、Zoom 约 40 分钟、两人同场、Director + 项目负责人）、机构与岗位速查、答题规则与故事库、初面 A/B/C 类题简版、⭐ 12 道终面重点题（中英对照）、到岗与签证口径、当天清单、面试前确认事项。
+`cifal-bangkok-final-round-prep.md` — 终面准备（完整精简版）：已确认面试信息（12/22 17:00、Zoom 约 40 分钟、两人同场、Director + 项目负责人）、机构与岗位速查、答题规则与故事库、初面 A/B/C 类题简版、⭐ 12 道终面重点题（中英对照）、到岗与签证口径、当天清单、面试前确认事项。终面已结束，本文件保留为答题素材库。
+
+### 终面纪要
+
+`cifal-bangkok-final-round-debrief.md` — 12/22 终面后的真实复盘（脱敏版）：截图可证的现场流程（轮流自我介绍、主任对 CIFAL/AIT Extension 定位与实习生工作的长段介绍、2 月到岗确认）、现场正面信号与论文口径等复盘注意点、"疑似两人同批接收、以邮件为准"的结果判断，以及 **offer/邀请信 → 泰国实习签证 → 导师与校内派出程序 → 报销票据** 的完整后续链路和行动清单。正式问答环节未被截图覆盖，纪要中已明确标注待补。
 
 ## 脱敏说明
 
@@ -98,3 +105,4 @@ UN-CBI/
 - 新版英文简历为提交版，保留真实姓名与联系方式（见上方隐私提示）；
 - 雅思成绩单、作品集使用 redaction 方式遮盖并重建；
 - 面试手册中的腾讯会议号、会议链接及个人姓名已删除或替换；终面 Zoom 链接与密码不入库。
+- 终面纪要中另一位候选人、面试官全名及现场转写截图均不入库，统一以角色代称（主任/J、项目负责人 R、另一位候选人）；原始长截图与 offer/签证等含个人信息的文件只保存在仓库外的私人目录。
